@@ -2,7 +2,7 @@
 
 | **Name:** |Adriel Dennis M | **Reg. No.:** |26012668|
 |---|---|---|---|
-| **Date:** |28/11/2026| **Batch / Section:** |26ODJ084|
+| **Date:** |04/12/2026| **Batch / Section:** |26ODJ084|
 
 ---
 
@@ -54,14 +54,14 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-<img width="1252" height="1600" alt="KVL circuit" src="https://github.com/user-attachments/assets/81cf3d34-54bb-41c8-bd89-a247f0cca8f9" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-04 at 7 56 59 PM (2)" src="https://github.com/user-attachments/assets/53001819-5a50-41ef-9788-314313941c7a" />
 
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-<img width="1273" height="1600" alt="KCL circuit" src="https://github.com/user-attachments/assets/100c2d5d-954b-42dc-b4e1-cd8cf4430781" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-04 at 7 56 59 PM (1)" src="https://github.com/user-attachments/assets/14203da4-292a-48b5-9411-d98f45f993cb" />
 
 **Figure 2:** KCL verification circuit
 
@@ -71,14 +71,14 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d4d4572d-d61e-4e19-863c-d1e53dcdafb4" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-04 174339" src="https://github.com/user-attachments/assets/8f68b577-d2c7-4b71-8186-9ad9cce4c78e" />
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bffb4121-0b51-44f8-9398-8d335e9d07e0" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-04 175059" src="https://github.com/user-attachments/assets/4df17dc4-8a09-4b96-9bd0-a15e218fa053" />
 
 
 **Figure 4:** Proteus simulation of KCL circuit
@@ -89,7 +89,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |100|1668|27.8|55.6|100.05|
+| Theoritical |100|16.68|27.8|55.6|100.05|
 | Practical |100|16.7|27.8|55.6|100.1|
 
 ### B. KCL – Current measurements
@@ -106,9 +106,10 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-04 at 7 56 58 PM" src="https://github.com/user-attachments/assets/20095937-1ea1-4325-a722-d5a91bfc8d44" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-04 at 7 56 58 PM (1)" src="https://github.com/user-attachments/assets/7835b849-f21b-4aee-b184-0b0033fedc14" />
 
-<img width="1600" height="1178" alt="kvl cal 1" src="https://github.com/user-attachments/assets/b4a106b1-820a-40e0-aa0a-c703a857f5aa" />
-<img width="1296" height="310" alt="kvl cal 2" src="https://github.com/user-attachments/assets/17f8abeb-c5fd-4c25-9a68-57c5b60b17f4" />
+
 
 **Figure 5:** KVL calculation
 
@@ -117,9 +118,9 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-04 at 7 56 58 PM (2)" src="https://github.com/user-attachments/assets/2d8225ea-87d7-4fbd-b651-181267437568" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-04 at 7 56 59 PM" src="https://github.com/user-attachments/assets/a2b4549d-1658-4295-94fc-fa979d0723df" />
 
-<img width="1296" height="1168" alt="kcl cal 1" src="https://github.com/user-attachments/assets/859d33db-111e-4ff5-84da-e131d3681f93" />
-<img width="1600" height="1124" alt="kcl cal 2" src="https://github.com/user-attachments/assets/c5720eef-e6f8-4493-86ee-0b4718863ca1" />
 
 **Figure 6:** KCL calculation
 
